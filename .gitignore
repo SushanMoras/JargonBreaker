@@ -1,0 +1,16 @@
+# Security: Hide private environment keys
+.env
+.env.local
+
+# Dependencies: Hide downloaded packages
+node_modules/
+
+# Production: Hide built website assets
+dist/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local environment override files
+.env*.local
